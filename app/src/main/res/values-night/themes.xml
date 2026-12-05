@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.CustomAI" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B9C1FF</item>
+        <item name="android:statusBarColor">#101218</item>
+        <item name="android:navigationBarColor">#101218</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
